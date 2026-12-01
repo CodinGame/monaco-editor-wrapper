@@ -12,7 +12,7 @@
   {
     "publisher": "Dart-Code",
     "name": "dart-code",
-    "version": "3.147.20261123"
+    "version": "3.149.20261130"
   },
   {
     "publisher": "haskell",
@@ -77,7 +77,7 @@
   {
     "publisher": "redhat",
     "name": "java",
-    "version": "1.59.2026112408"
+    "version": "1.59.2026120108"
   },
   {
     "publisher": "sumneko",
@@ -87,7 +87,7 @@
   {
     "publisher": "ms-vscode",
     "name": "cpptools",
-    "version": "1.35.6"
+    "version": "1.36.0"
   },
   {
     "publisher": "ms-dotnettools",
@@ -102,7 +102,7 @@
   {
     "publisher": "REditorSupport",
     "name": "r",
-    "version": "3.5.20261123"
+    "version": "3.5.20261201"
   },
   {
     "publisher": "castwide",
@@ -117,7 +117,7 @@
   {
     "publisher": "svelte",
     "name": "svelte-vscode",
-    "version": "110.3.2"
+    "version": "110.3.4"
   },
   {
     "publisher": "batisteo",
